@@ -1,6 +1,4 @@
 Complete Optimization Summary for Our Query (Corrected)
-text
-
 OPTIMIZATION                  WHAT IT DID                        WHAT IT SAVED
 ──────────────────────────────────────────────────────────────────────────────────────────
 
